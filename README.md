@@ -35,18 +35,18 @@ My projects tend to start with a small problem and somehow end up involving prot
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 November 2026 - To: 29 November 2026
+From: 23 November 2026 - To: 30 November 2026
 
-Total Time: 5 hrs 41 mins
+Total Time: 5 hrs 36 mins
 
-Other        3 hrs 12 mins   █████████░░░░░░░░░░░░░░░░   36.06 %
-Python       2 hrs 41 mins   ███████▓░░░░░░░░░░░░░░░░░   30.30 %
-TOML         57 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.78 %
-CSV          31 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.98 %
-Markdown     23 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 %
-Text         19 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 %
-JSON         16 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.03 %
-Bash         14 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.75 %
+Other        3 hrs 4 mins    █████████░░░░░░░░░░░░░░░░   35.42 %
+Python       2 hrs 46 mins   ████████░░░░░░░░░░░░░░░░░   31.89 %
+TOML         53 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.27 %
+CSV          31 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.12 %
+Text         19 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 %
+Markdown     17 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 %
+Bash         17 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.33 %
+JSON         16 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.10 %
 ```
 
 <!--END_SECTION:waka-->
