@@ -35,17 +35,16 @@ My projects tend to start with a small problem and somehow end up involving prot
 <!--START_SECTION:waka-->
 
 ```txt
-From: 13 December 2026 - To: 20 December 2026
+From: 14 December 2026 - To: 21 December 2026
 
-Total Time: 1 hr 55 mins
+Total Time: 3 hrs 43 mins
 
-Python       1 hr 34 mins    ███████████████░░░░░░░░░░   60.08 %
-Other        42 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.80 %
-Markdown     7 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   04.98 %
-Bash         5 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 %
-Swift        5 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 %
-JSON         1 min           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.12 %
-XML          0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 %
+Python       3 hrs 11 mins   ███████████████▓░░░░░░░░░   63.07 %
+Other        1 hr 20 mins    ██████▓░░░░░░░░░░░░░░░░░░   26.60 %
+JavaScript   15 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.07 %
+Markdown     8 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.92 %
+Swift        5 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.75 %
+JSON         1 min           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 %
 SSH Config   0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 %
 ```
 
